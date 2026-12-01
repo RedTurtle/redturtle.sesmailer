@@ -1,0 +1,23 @@
+# Metadata is in pyproject.toml and releases are built with hatchling, which
+# does not read this file; it mirrors the sdist content for check-manifest and
+# for tools that build with setuptools.
+include *.md
+include LICENSE.GPL
+include Makefile
+include mx.ini
+include instance.yaml
+include setup.py
+include pyproject.toml
+include .editorconfig
+include .flake8
+
+recursive-include .github *
+recursive-include .vscode *
+recursive-include news *
+recursive-include scripts *
+recursive-include src *
+recursive-include tests *
+
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude uv.lock

@@ -43,3 +43,5 @@ var/
 /venv/
 constraints*.txt
 requirements*.txt
+# uv (generated, not committed for libraries)
+uv.lock
