@@ -3,7 +3,7 @@ name = "redturtle.sesmailer"
 dynamic = ["version", "readme"]
 description = "Send Plone MailHost emails through the Amazon SES v2 API instead of SMTP"
 license = { file = "LICENSE.GPL" }
-requires-python = ">=3.10"
+requires-python = ">=3.10,<3.15"
 authors = [
     { name = "RedTurtle", email = "sviluppo@redturtle.it" },
 ]
@@ -25,6 +25,7 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
     "setuptools",
