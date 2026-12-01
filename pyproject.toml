@@ -2,7 +2,7 @@
 name = "redturtle.sesmailer"
 dynamic = ["version", "readme"]
 description = "Send Plone MailHost emails through the Amazon SES v2 API instead of SMTP"
-license = "GPL-2.0-only"
+license = { file = "LICENSE.GPL" }
 requires-python = ">=3.10"
 authors = [
     { name = "RedTurtle", email = "sviluppo@redturtle.it" },
@@ -495,6 +495,12 @@ constraint-dependencies = [
     "zope.viewlet==5.0",
     # end constraints from: https://dist.plone.org/release/6.0.15/constraints.txt
 ]
+
+# Read by setuptools only, when the package is installed through setup.py
+# (e.g. zc.buildout "develop"); hatchling uses the [tool.hatch] sections.
+[tool.setuptools.dynamic]
+version = {attr = "redturtle.sesmailer.__version__"}
+readme = {file = ["README.md", "CHANGELOG.md"], content-type = "text/markdown"}
 
 [tool.hatch.version]
 path = "src/redturtle/sesmailer/__init__.py"
