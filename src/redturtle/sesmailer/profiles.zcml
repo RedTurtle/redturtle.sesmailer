@@ -1,0 +1,17 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:genericsetup="http://namespaces.zope.org/genericsetup"
+    i18n_domain="redturtle.sesmailer"
+    >
+
+  <!-- Empty profile: the package has no persistent configuration, but it
+       still shows up (and can be installed) in the Add-ons control panel. -->
+  <genericsetup:registerProfile
+      name="default"
+      title="redturtle.sesmailer"
+      description="Send MailHost emails through the Amazon SES v2 API (configured with SES_* environment variables)."
+      provides="Products.GenericSetup.interfaces.EXTENSION"
+      directory="profiles/default"
+      />
+
+</configure>

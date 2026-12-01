@@ -1,0 +1,18 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:monkey="http://namespaces.plone.org/monkey"
+    i18n_domain="redturtle.sesmailer"
+    >
+
+  <include package="collective.monkeypatcher" />
+  <include file="profiles.zcml" />
+
+  <monkey:patch
+      original="_makeMailer"
+      replacement=".patches.makeMailer"
+      class="Products.MailHost.MailHost.MailBase"
+      description="Use Amazon SES API for MailHost when SES_REGION is set"
+      preserveOriginal="true"
+      />
+
+</configure>
