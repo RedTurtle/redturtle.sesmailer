@@ -498,6 +498,11 @@ constraint-dependencies = [
 
 # Read by setuptools only, when the package is installed through setup.py
 # (e.g. zc.buildout "develop"); hatchling uses the [tool.hatch] sections.
+[tool.setuptools.packages.find]
+# Explicit, so that "python setup.py --name" (used by zest.releaser) does not
+# print setuptools' automatic discovery messages on stdout.
+where = ["src"]
+
 [tool.setuptools.dynamic]
 version = {attr = "redturtle.sesmailer.__version__"}
 readme = {file = ["README.md", "CHANGELOG.md"], content-type = "text/markdown"}
