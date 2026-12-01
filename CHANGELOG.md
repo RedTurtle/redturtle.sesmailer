@@ -8,3 +8,10 @@
 -->
 
 <!-- towncrier release notes start -->
+
+## 1.0.0a0 (2026-12-01)
+
+
+### Feature
+
+- Send Plone MailHost emails through the Amazon SES v2 API when `SES_REGION` is set; SMTP is untouched otherwise.
